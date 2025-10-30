@@ -1,0 +1,230 @@
+{
+  "brand": {
+    "name": "BridgeHire",
+    "tagline": "Connecting U.S. Businesses to Brazilian Talent"
+  },
+  "meta": {
+    "title": "BridgeHire | Brazilian Remote Assistants for U.S. Small Businesses",
+    "description": "We connect U.S. small businesses with dedicated, multilingual Brazilian professionals to handle remote customer service, finance, marketing, and operations.",
+    "keywords": "bridgehire, remote assistant, brazilian talent, us small business, outsourcing, back-office, customer support",
+    "ogTitle": "BridgeHire — Match Your Business with the Right Remote Assistant",
+    "ogDescription": "Save time, grow faster, and deliver standout service with fully managed Brazilian professionals from BridgeHire."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "howItWorks": "How It Works",
+    "sectors": "Industries",
+    "why": "Why BridgeHire",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "hero": {
+    "kicker": "BridgeHire – Connecting U.S. Businesses to Brazilian Talent",
+    "title": "Save Time. Grow Faster. Hire with Intelligence.",
+    "subtitle": "BridgeHire pairs U.S. small businesses with fluent, highly skilled Brazilian professionals ready to work remotely.",
+    "ctaPrimary": "Get Started",
+    "ctaSecondary": "Schedule a Call",
+    "imageAlt": "Small U.S. business owner on a video call with a Brazilian remote assistant",
+    "video": {
+      "title": "Watch BridgeHire in action",
+      "description": "Replace this placeholder clip with your English hero video presenting the company to new clients.",
+      "instructions": "Place the file at public/videos/hero-en.mp4 (optional poster at public/videos/hero-poster.jpg).",
+      "fallback": "Your browser does not support HTML5 video.",
+      "poster": "/videos/hero-poster.jpg",
+      "src": "/videos/hero-en.mp4"
+    }
+  },
+  "about": {
+    "title": "Helping Small Businesses Do More.",
+    "paragraphs": [
+      "BridgeHire was born in Sarasota, Florida, to help small businesses scale their operations with qualified Brazilian talent.",
+      "We understand that owners juggle everything—customer calls, finances, scheduling, and growth — all at once.",
+      "Our dedicated assistants take care of back-office, marketing, and customer service so you can focus on delivering great work and growing your business."
+    ],
+    "highlights": [
+      {
+        "icon": "💡",
+        "label": "Time savings"
+      },
+      {
+        "icon": "💬",
+        "label": "Multilingual support (English • Spanish • Portuguese)"
+      },
+      {
+        "icon": "⚙️",
+        "label": "Full business assistance"
+      },
+      {
+        "icon": "📈",
+        "label": "Growth-focused partnership"
+      }
+    ]
+  },
+  "howItWorks": {
+    "title": "Simple, Fast, and Fully Managed.",
+    "steps": [
+      {
+        "icon": "🗓",
+        "title": "Step 1 — Tell us what you need",
+        "description": "Share your industry, daily routines, and the tasks you want support with."
+      },
+      {
+        "icon": "🎯",
+        "title": "Step 2 — Meet your dedicated assistant",
+        "description": "We select a fluent professional who matches your profile and work style."
+      },
+      {
+        "icon": "💻",
+        "title": "Step 3 — Start working remotely",
+        "description": "Your assistant operates on U.S. business hours, either full-time or part-time."
+      },
+      {
+        "icon": "🔄",
+        "title": "Step 4 — Swap anytime",
+        "description": "Not a perfect fit? We'll replace your assistant within 60 days at no extra cost."
+      }
+    ]
+  },
+  "sectors": {
+    "title": "Tailored Solutions for Your Type of Business.",
+    "items": [
+      {
+        "icon": "🧹",
+        "name": "Cleaning Companies",
+        "description": "Ideal for teams with 5–10 field professionals.",
+        "bullets": [
+          "Confirm client appointments and reminders",
+          "Collect post-service feedback and reviews",
+          "Monitor supplies and replenishments",
+          "Coordinate internal communications and payroll",
+          "Publish on social media and keep the calendar organized"
+        ]
+      },
+      {
+        "icon": "🔧",
+        "name": "General Services, Electricians & Plumbers",
+        "description": "Keep operations organized while you focus on field work.",
+        "bullets": [
+          "Manage routes and scheduling daily",
+          "Send estimates and proposals",
+          "Handle customer communication and follow-ups",
+          "Update social media and track invoicing"
+        ]
+      },
+      {
+        "icon": "🪨",
+        "name": "Stone & Countertop Shops",
+        "description": "Professionals experienced with AutoCAD for precise technical drawings.",
+        "bullets": [
+          "Prepare detailed estimates",
+          "Coordinate with suppliers and logistics partners",
+          "Support marketing and commercial relationships",
+          "Keep finances organized and invoices on track"
+        ]
+      },
+      {
+        "icon": "🏠",
+        "name": "Flooring, Roofing & Remodeling",
+        "description": "Perfect when workflows and customer care need structure.",
+        "bullets": [
+          "Build estimates and follow up with leads",
+          "Manage work orders and project timelines",
+          "Produce content and social media posts",
+          "Track payments and send invoices"
+        ]
+      }
+    ]
+  },
+  "whyChoose": {
+    "title": "What Makes Us Different.",
+    "items": [
+      {
+        "icon": "🔹",
+        "title": "Dedicated Professionals",
+        "description": "An assistant who understands your business and acts like part of your team."
+      },
+      {
+        "icon": "🌎",
+        "title": "Multilingual Support",
+        "description": "Fluent in English, Spanish, and Portuguese across every channel."
+      },
+      {
+        "icon": "💰",
+        "title": "Flexible & Affordable",
+        "description": "U.S.-level quality at a fraction of local hiring costs."
+      },
+      {
+        "icon": "🛡",
+        "title": "Risk-Free Hiring",
+        "description": "Free replacement within 60 days if something isn't perfect."
+      },
+      {
+        "icon": "⏰",
+        "title": "U.S. Business Hours",
+        "description": "Real-time collaboration with your team and customers."
+      },
+      {
+        "icon": "📞",
+        "title": "Optional U.S. Phone Line",
+        "description": "Add a dedicated number for just $110/month."
+      },
+      {
+        "icon": "🤝",
+        "title": "Global Pass Experts Partnership",
+        "description": "Our trusted compliance and support ally on the ground in Brazil."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What Our Clients Say.",
+    "items": [
+      {
+        "quote": "Since hiring BridgeHire, I can focus on service delivery while my assistant handles scheduling, billing, and inbound calls. It completely transformed my business.",
+        "name": "Maria G.",
+        "role": "Cleaning company owner in Sarasota"
+      },
+      {
+        "quote": "Our remote assistant delivers daily reports and keeps clients updated. We cut administrative time by 40% in the first month.",
+        "name": "James L.",
+        "role": "Founder of a home maintenance company in Tampa"
+      },
+      {
+        "quote": "We needed Spanish fluency to serve customers near the border. BridgeHire found the right person in under two weeks.",
+        "name": "Carla R.",
+        "role": "Partner at a remodeling firm in Austin"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's Grow Your Business Together.",
+    "description": "We're ready to match your company with the ideal remote professional. Reach out for a free consultation.",
+    "button": "Request My Assistant",
+    "fields": {
+      "name": "Name",
+      "company": "Company",
+      "email": "Email",
+      "phone": "WhatsApp or Phone",
+      "message": "Message"
+    },
+    "details": {
+      "headline": "BridgeHire Support",
+      "addressLabel": "Address",
+      "address": "3607 Park Ridge Circle, Sarasota, FL 34243",
+      "phoneLabel": "Phone",
+      "phone": "+1 (941) 952-8573",
+      "emailLabel": "Email",
+      "email": "hello@bridgehire.com",
+      "hours": "Monday to Friday, 9am–6pm ET."
+    }
+  },
+  "footer": {
+    "company": "BridgeHire LLC | Sarasota, Florida, USA",
+    "address": "3607 Park Ridge Circle, Sarasota, FL 34243",
+    "phone": "+1 (941) 952-8573",
+    "website": "bridgehire.com",
+    "partner": "Partnered with Global Pass Experts",
+    "rights": "All rights reserved."
+  }
+}

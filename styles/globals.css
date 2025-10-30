@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  html {
+    font-family: theme("fontFamily.sans");
+    background-color: theme("colors.white");
+    color: theme("colors.ink");
+  }
+
+  body {
+    @apply bg-white text-ink antialiased;
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glass {
+    background: rgba(20, 36, 62, 0.55);
+    backdrop-filter: blur(12px);
+  }
+}

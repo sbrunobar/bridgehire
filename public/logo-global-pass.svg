@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Global Pass logo</title>
+  <desc id="desc">Stylised globe with a golden arrow wrapping around it.</desc>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1a365d" stop-opacity="0.2"/>
+      <stop offset="70%" stop-color="#0b1d38" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0b1d38" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arrowGradient" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#f3d063"/>
+      <stop offset="100%" stop-color="#d6a93f"/>
+    </linearGradient>
+    <linearGradient id="globeGradient" x1="30%" x2="70%" y1="10%" y2="90%">
+      <stop offset="0%" stop-color="#2d62a8"/>
+      <stop offset="100%" stop-color="#1a3f7a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="110" fill="url(#glow)"/>
+  <circle cx="120" cy="120" r="94" fill="url(#globeGradient)"/>
+  <g fill="none" stroke="#99b6e3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75">
+    <ellipse cx="120" cy="120" rx="78" ry="94"/>
+    <ellipse cx="120" cy="120" rx="94" ry="78"/>
+    <path d="M120 26v188M26 120h188"/>
+    <path d="M50 70c40 16 100 16 140 0M50 170c40-16 100-16 140 0"/>
+  </g>
+  <path fill="url(#arrowGradient)" d="M201 92c-32 12-60 29-87 52-20 17-40 40-40 40-9 9-22 12-33 6-8-4-9-11-5-18 0 0 16-30 44-49 40-27 88-41 121-45l-14-20 41 12-10 39-17-17z"/>
+</svg>

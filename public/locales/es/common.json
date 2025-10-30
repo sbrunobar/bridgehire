@@ -1,0 +1,230 @@
+{
+  "brand": {
+    "name": "BridgeHire",
+    "tagline": "Conectando Empresas Estadounidenses con Talento Brasileño"
+  },
+  "meta": {
+    "title": "BridgeHire | Asistentes Remotos Brasileños para Pequeñas Empresas en EE. UU.",
+    "description": "Conectamos a pequeñas empresas estadounidenses con profesionales brasileños dedicados y multilingües para gestionar servicio al cliente, finanzas, marketing y operaciones remotas.",
+    "keywords": "bridgehire, asistente remoto, talento brasileño, pequeñas empresas ee. uu., subcontratación, back-office, atención al cliente",
+    "ogTitle": "BridgeHire — Encuentra al Asistente Remoto Ideal para tu Negocio",
+    "ogDescription": "Ahorra tiempo, crece más rápido y ofrece un servicio excepcional con profesionales brasileños gestionados por BridgeHire."
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre Nosotros",
+    "howItWorks": "Cómo Funciona",
+    "sectors": "Sectores",
+    "why": "Por Qué BridgeHire",
+    "testimonials": "Testimonios",
+    "contact": "Contacto",
+    "language": "Idioma"
+  },
+  "hero": {
+    "kicker": "BridgeHire – Conectando Empresas Estadounidenses con Talento Brasileño",
+    "title": "Ahorra Tiempo. Crece Más Rápido. Contrata con Inteligencia.",
+    "subtitle": "BridgeHire conecta a pequeñas empresas estadounidenses con profesionales brasileños fluidos y altamente capacitados listos para trabajar de forma remota.",
+    "ctaPrimary": "Comenzar Ahora",
+    "ctaSecondary": "Agendar una Llamada",
+    "imageAlt": "Pequeño empresario estadounidense en videollamada con un asistente remoto brasileño",
+    "video": {
+      "title": "Conoce BridgeHire",
+      "description": "Reemplaza este clip con tu video en español presentando la empresa en la sección principal.",
+      "instructions": "Guarda el archivo en public/videos/hero-es.mp4 (y opcionalmente un póster en public/videos/hero-poster.jpg).",
+      "fallback": "Tu navegador no admite la reproducción de video HTML5.",
+      "poster": "/videos/hero-poster.jpg",
+      "src": "/videos/hero-es.mp4"
+    }
+  },
+  "about": {
+    "title": "Ayudamos a las Pequeñas Empresas a Lograr Más.",
+    "paragraphs": [
+      "BridgeHire nació en Sarasota, Florida, para ayudar a las pequeñas empresas a escalar con talento brasileño calificado.",
+      "Sabemos que los emprendedores manejan todo: responder a clientes, cuidar las finanzas, organizar la agenda y aún así hacer crecer el negocio.",
+      "Nuestros asistentes dedicados se encargan del back-office, el marketing y la atención al cliente para que te concentres en ofrecer un gran servicio y expandir tu empresa."
+    ],
+    "highlights": [
+      {
+        "icon": "💡",
+        "label": "Ahorro de tiempo"
+      },
+      {
+        "icon": "💬",
+        "label": "Soporte multilingüe (Inglés • Español • Portugués)"
+      },
+      {
+        "icon": "⚙️",
+        "label": "Asistencia integral de negocios"
+      },
+      {
+        "icon": "📈",
+        "label": "Enfoque en crecimiento"
+      }
+    ]
+  },
+  "howItWorks": {
+    "title": "Simple, Rápido y Totalmente Gestionado.",
+    "steps": [
+      {
+        "icon": "🗓",
+        "title": "Paso 1 — Cuéntanos qué necesitas",
+        "description": "Comparte tu sector, tu rutina y las tareas en las que requieres apoyo."
+      },
+      {
+        "icon": "🎯",
+        "title": "Paso 2 — Conoce a tu asistente dedicado",
+        "description": "Seleccionamos a un profesional fluido que encaje con tu perfil y cultura de trabajo."
+      },
+      {
+        "icon": "💻",
+        "title": "Paso 3 — Comienza a trabajar en remoto",
+        "description": "Tu asistente opera en el horario comercial de EE. UU., a tiempo completo o parcial."
+      },
+      {
+        "icon": "🔄",
+        "title": "Paso 4 — Cambia cuando lo necesites",
+        "description": "¿No es el ajuste ideal? Reemplazamos a tu asistente sin costo adicional dentro de los 60 días."
+      }
+    ]
+  },
+  "sectors": {
+    "title": "Soluciones a la Medida de tu Negocio.",
+    "items": [
+      {
+        "icon": "🧹",
+        "name": "Empresas de Limpieza",
+        "description": "Ideal para equipos con 5 a 10 profesionales de campo.",
+        "bullets": [
+          "Confirmación de horarios con los clientes",
+          "Seguimiento post-servicio y solicitud de comentarios",
+          "Control de insumos y reposiciones",
+          "Comunicación interna y gestión de pagos",
+          "Publicaciones en redes sociales y organización de la agenda"
+        ]
+      },
+      {
+        "icon": "🔧",
+        "name": "Servicios Generales, Electricistas y Plomeros",
+        "description": "Mantén tu operación organizada mientras te concentras en el trabajo en campo.",
+        "bullets": [
+          "Gestión diaria de rutas y agendamientos",
+          "Envío de presupuestos y propuestas",
+          "Comunicación y seguimiento con los clientes",
+          "Actualizaciones en redes sociales y control de facturación"
+        ]
+      },
+      {
+        "icon": "🪨",
+        "name": "Marmolerías y Superficies Decorativas",
+        "description": "Profesionales con experiencia en AutoCAD para planos técnicos precisos.",
+        "bullets": [
+          "Elaboración de presupuestos detallados",
+          "Comunicación con proveedores y logística",
+          "Apoyo en marketing y relaciones comerciales",
+          "Control financiero y de facturación"
+        ]
+      },
+      {
+        "icon": "🏠",
+        "name": "Empresas de Pisos, Techos y Remodelaciones",
+        "description": "Perfecto para quienes necesitan flujos y atención al cliente bien estructurados.",
+        "bullets": [
+          "Creación de presupuestos y seguimiento de clientes",
+          "Gestión de órdenes de trabajo y cronogramas",
+          "Producción de contenido y publicaciones en redes sociales",
+          "Control de pagos y emisión de facturas"
+        ]
+      }
+    ]
+  },
+  "whyChoose": {
+    "title": "Lo que nos Hace Diferentes.",
+    "items": [
+      {
+        "icon": "🔹",
+        "title": "Profesionales Dedicados",
+        "description": "Un asistente que entiende tu negocio y actúa como parte de tu equipo."
+      },
+      {
+        "icon": "🌎",
+        "title": "Soporte Multilingüe",
+        "description": "Fluidez en inglés, español y portugués en todos los canales."
+      },
+      {
+        "icon": "💰",
+        "title": "Flexible y Accesible",
+        "description": "Calidad estadounidense por una fracción del costo local."
+      },
+      {
+        "icon": "🛡",
+        "title": "Contratación sin Riesgos",
+        "description": "Reemplazo gratuito dentro de los 60 días si algo no funciona."
+      },
+      {
+        "icon": "⏰",
+        "title": "Horario Comercial de EE. UU.",
+        "description": "Colaboración en tiempo real con tu equipo y tus clientes."
+      },
+      {
+        "icon": "📞",
+        "title": "Línea Telefónica Estadounidense Opcional",
+        "description": "Agrega un número dedicado por solo US$110 al mes."
+      },
+      {
+        "icon": "🤝",
+        "title": "Alianza con Global Pass Experts",
+        "description": "Nuestro socio de confianza en Brasil para compliance y soporte local."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Lo que Dicen Nuestros Clientes.",
+    "items": [
+      {
+        "quote": "Desde que contraté a BridgeHire puedo dedicarme a los servicios mientras mi asistente maneja agendas, cobros y llamadas. Transformó por completo mi negocio.",
+        "name": "Maria G.",
+        "role": "Propietaria de una empresa de limpieza en Sarasota"
+      },
+      {
+        "quote": "El asistente remoto entrega reportes diarios y mantiene informados a nuestros clientes. Reducimos un 40% el tiempo administrativo.",
+        "name": "James L.",
+        "role": "Fundador de una empresa de mantenimiento residencial en Tampa"
+      },
+      {
+        "quote": "Necesitábamos fluidez en español para atender clientes en la frontera. BridgeHire encontró a la persona ideal en menos de dos semanas.",
+        "name": "Carla R.",
+        "role": "Socia de una empresa de remodelaciones en Austin"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Hagamos Crecer tu Negocio Juntos.",
+    "description": "Estamos listos para encontrar al profesional remoto ideal para tu empresa. Contáctanos y recibe una consultoría gratuita.",
+    "button": "Solicitar mi Asistente",
+    "fields": {
+      "name": "Nombre",
+      "company": "Empresa",
+      "email": "Correo",
+      "phone": "WhatsApp o Teléfono",
+      "message": "Mensaje"
+    },
+    "details": {
+      "headline": "Soporte BridgeHire",
+      "addressLabel": "Dirección",
+      "address": "3607 Park Ridge Circle, Sarasota, FL 34243",
+      "phoneLabel": "Teléfono",
+      "phone": "+1 (941) 952-8573",
+      "emailLabel": "Correo",
+      "email": "hello@bridgehire.com",
+      "hours": "Atención de lunes a viernes, de 9 a 18 h (ET)."
+    }
+  },
+  "footer": {
+    "company": "BridgeHire LLC | Sarasota, Florida, EE. UU.",
+    "address": "3607 Park Ridge Circle, Sarasota, FL 34243",
+    "phone": "+1 (941) 952-8573",
+    "website": "bridgehire.com",
+    "partner": "En alianza con Global Pass Experts",
+    "rights": "Todos los derechos reservados."
+  }
+}
